@@ -1,0 +1,47 @@
+[
+  {
+    "message_id": "<demo-001@ciee.org.br>",
+    "sender_name": "CIEE",
+    "sender_email": "vagas@ciee.org.br",
+    "subject": "Estágio em Direito — inscrições encerram hoje",
+    "date": "2026-12-07T07:42:00-03:00",
+    "body": "Olá, Artur.\n\nTemos uma vaga de estágio em Direito no escritório parceiro em São Paulo (híbrido).\nBolsa de R$ 1.800 + auxílio-transporte. Carga de 6h por dia.\n\nAs inscrições se encerram hoje às 18h. Candidate-se pelo portal com seu currículo atualizado.\n\nEquipe CIEE",
+    "is_bulk": false
+  },
+  {
+    "message_id": "<demo-002@substack.com>",
+    "sender_name": "Newsletter Tech",
+    "sender_email": "news@substack.com",
+    "subject": "As 10 ferramentas de IA da semana",
+    "date": "2026-12-07T06:10:00-03:00",
+    "body": "Esta semana separamos novidades de IA, dicas de produtividade e links interessantes. Descadastrar.",
+    "is_bulk": true
+  },
+  {
+    "message_id": "<demo-003@escritorio-silva.com.br>",
+    "sender_name": "Ana Silva",
+    "sender_email": "rh@escritorio-silva.com.br",
+    "subject": "Convite para entrevista — estágio jurídico",
+    "date": "2026-12-07T08:05:00-03:00",
+    "body": "Artur, bom dia.\n\nAnalisamos seu currículo e gostaríamos de convidá-lo para uma entrevista para a vaga de estágio jurídico no nosso escritório, em formato híbrido.\n\nPodemos conversar amanhã às 10h? Confirme o horário respondendo este e-mail.\n\nAtenciosamente,\nAna Silva — RH",
+    "is_bulk": false
+  },
+  {
+    "message_id": "<demo-004@lojax.com>",
+    "sender_name": "Loja X",
+    "sender_email": "promo@lojax.com",
+    "subject": "50% OFF em toda a loja — só hoje",
+    "date": "2026-12-07T05:30:00-03:00",
+    "body": "Aproveite o cupom e garanta descontos em todos os produtos. Oferta válida só hoje.",
+    "is_bulk": true
+  },
+  {
+    "message_id": "<demo-005@vagasjuridicas.com.br>",
+    "sender_name": "Vagas Jurídicas",
+    "sender_email": "contato@vagasjuridicas.com.br",
+    "subject": "Vaga júnior em Direito — 100% remoto",
+    "date": "2026-12-07T07:15:00-03:00",
+    "body": "Olá, Artur.\n\nO departamento jurídico de uma empresa de tecnologia está contratando advogado júnior para atuar 100% remoto com contratos e compliance.\n\nRequisitos: OAB ativa e até 2 anos de experiência. Salário a combinar.\n\nCandidate-se até 12/12 pelo link da vaga.\n\nEquipe Vagas Jurídicas",
+    "is_bulk": false
+  }
+]

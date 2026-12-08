@@ -1,0 +1,122 @@
+{
+  "gmail": {
+    "address": "meloartur75@gmail.com",
+    "imap_host": "imap.gmail.com",
+    "mailbox": "ALL",
+    "search_terms": [
+      "vaga",
+      "vagas",
+      "estagio",
+      "estagiario",
+      "trainee",
+      "aprendiz",
+      "junior",
+      "juridico",
+      "advogado",
+      "advocacia",
+      "oab",
+      "recrutamento",
+      "recrutador",
+      "selecao",
+      "entrevista",
+      "curriculo",
+      "contratacao",
+      "oportunidade",
+      "processo seletivo"
+    ],
+    "search_lookback_days": 4,
+    "first_run_lookback_days": 1,
+    "lookback_days": 3,
+    "max_emails_per_run": 60,
+    "max_body_chars": 6000
+  },
+  "ai": {
+    "enabled": true,
+    "model": "gemini-3.5-flash-lite",
+    "min_score": 7,
+    "urgent_score": 9,
+    "timeout_seconds": 40,
+    "max_summary_chars": 220
+  },
+  "telegram": {
+    "chat_id": "",
+    "disable_preview": true
+  },
+  "rules": {
+    "noise_senders": [
+      "newsletter@",
+      "marketing@",
+      "promo@",
+      "mailer-daemon@"
+    ],
+    "noise_domains": [
+      "substack.com",
+      "medium.com",
+      "shopifyemail.com",
+      "facebookmail.com",
+      "instagram.com"
+    ],
+    "noise_keywords": [
+      "promoção",
+      "promocao",
+      "desconto",
+      "% off",
+      "cupom",
+      "liquidação",
+      "liquidacao",
+      "black friday"
+    ],
+    "priority_senders": [],
+    "priority_domains": [
+      "ciee.org.br",
+      "nube.com.br",
+      "gupy.io",
+      "vagas.com.br",
+      "linkedin.com",
+      "indeed.com",
+      "catho.com.br",
+      "infojobs.com.br",
+      "iel.org.br"
+    ],
+    "priority_keywords": [
+      "estágio",
+      "estagio",
+      "estagiário",
+      "estagiario",
+      "direito",
+      "jurídico",
+      "juridico",
+      "advocacia",
+      "escritório",
+      "escritorio",
+      "processo seletivo",
+      "entrevista",
+      "vaga",
+      "vagas",
+      "trainee",
+      "júnior",
+      "junior",
+      "aprendiz",
+      "oab",
+      "tribunal",
+      "procuradoria",
+      "defensoria",
+      "ministério público",
+      "ministerio publico",
+      "currículo",
+      "curriculo"
+    ]
+  },
+  "message": {
+    "title": "Vagas e Estágios (Direito)",
+    "max_items": 10,
+    "notify_when_empty": true
+  },
+  "schedule": {
+    "times": ["08:00", "15:00"]
+  },
+  "paths": {
+    "state_db": "state/alerta.db",
+    "logs_dir": "logs"
+  }
+}
